@@ -67,6 +67,19 @@ Cyber-Energy-Security/
 │   ├── hardening_checklist.md       ← SL-2 hardening checklist (Day 5)
 │   ├── verify_hardening.sh          ← automated checklist checks against the Docker lab (Days 5-6)
 │   └── compare_scans.py             ← before/after OTSafeScanner comparison (Day 6)
+├── Module_7-pentest-capstone/
+│   ├── README.md                    ← capstone overview + quick start (fork-and-showcase)
+│   ├── CAPSTONE_GUIDE.md            ← the guided seven-phase authorised penetration test
+│   ├── docker-compose.yml           ← the Palanca target range (Purdue L1-L3, SIS excluded)
+│   ├── setup.sh / teardown.sh       ← stand the range up / tear it down (no sudo)
+│   ├── ot_safe_nmap.sh              ← OT-safe Nmap profile (per Purdue level)
+│   ├── otpenf/                      ← OTPenF Python toolkit: recon, OPC-UA, web, controlled Modbus, reporting
+│   ├── roe/                         ← Rules of Engagement + tool approval register
+│   ├── docs/                        ← methodology, safety & ethics, skills-demonstrated map
+│   ├── deliverables/, remediation/  ← PTES report template, finding template, roadmap
+│   ├── showcase/                    ← portfolio guide, LinkedIn copy, interview prep
+│   ├── sims/, hmi/, historian/, eng-ws/ ← lab images (Modbus sims, vulnerable HMI web + OPC-UA, DMZ historian, attack box)
+│   └── instructor-only/             ← expected-findings answer key; strip before handing to a cohort
 └── <ModuleName>/                    ← future modules — either pattern above is fine
     └── README.md
 ```
